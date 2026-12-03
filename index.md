@@ -50,7 +50,7 @@ More data science and public health-related projects will be added as I gain exp
 
 **Resume**
 
-[View My Resume (PDF)](Data_Science_Resume_Draft.pdf)
+[View My Resume](Data_Science_Resume_Draft.pdf)
 
 **Contact**
 
